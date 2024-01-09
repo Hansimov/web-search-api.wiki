@@ -191,6 +191,7 @@ Terminology:
 }
 ```
 
+</details>
 
 # `/question_to_context` <sup>(Require LLM, Web Connectivity and Embedding)</sup>
 
