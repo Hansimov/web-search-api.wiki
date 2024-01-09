@@ -49,9 +49,9 @@ Terminology:
 ```js
 {
     "queries": ["...", ...], // list[str]
-    "results_num": 5, // int
-    "safe": false,  // bool
-    "types":["web", "image", "video", "news"], // list[str]
+    "results_num": 5, // int (optional), num of search results
+    "safe": false,  // bool (optional), safe search
+    "types":["web", "image", "video", "news"], // list[str], default value is ["web"]
 }
 ```
 
@@ -89,25 +89,25 @@ Terminology:
 
 ## Input
 
-> Similar to output schema of `/search_by_query`
+> Similar to output schema of `/queries_to_search_results`
 
 ```js
 {
     "query": "...", // str
     "search_results": [
         {
-            "site": "...",     // str
-            "title": "...",    // str
-            "url": "...",      // str
-            "abstract": "...", // str
+            "site": "...",     // str (optional)
+            "title": "...",    // str (optional)
+            "url": "...",      // str (optional)
+            "abstract": "...", // str (optional)
             "text": "...",     // str
             "index": 0,        // int
-            "type": "web"      // str
+            "type": "web"      // str (optional)
         },
         ...
     ],
-    "token_limit": ..., // int, limit of total token count of returned retrievals
-    "top_k": ... // int, limit of count of retrieval nodes or text chunks
+    "token_limit": 8192, // int (optional), limit of total token count of returned retrievals
+    "top_k": 20          // int (optional), limit of count of retrieval nodes or text chunks
 }
 ```
 
@@ -119,12 +119,12 @@ Terminology:
     "retrievals": [
         {
             "meta": {
-                "site": "...",     // str
-                "title": "...",    // str
-                "url": "...",      // str
-                "abstract": "...", // str
+                "site": "...",     // str (optional)
+                "title": "...",    // str (optional)
+                "url": "...",      // str (optional)
+                "abstract": "...", // str (optional)
                 "index": ...,      // int
-                "type": "web",     // str
+                "type": "web",     // str (optional)
                 "node_count": ...  // int
             },
             "nodes": [
@@ -148,12 +148,12 @@ Terminology:
 
 <details open>
 <summary>
-<b>Description: Convert retrieval nodes to single string as llm chat context.</b>
+<b>Description: Convert retrieved document nodes to single string as LLM chat context.</b>
 </summary>
 
 ## Input
 
-> Same with output schema of `/retrieve_from_search_results`
+> Same with output schema of `/search_results_to_retrievals`
 
 ```js
 {
@@ -161,12 +161,12 @@ Terminology:
     "retrievals": [
         {
             "meta": {
-                "site": "...",     // str
-                "title": "...",    // str
-                "url": "...",      // str
-                "abstract": "...", // str
+                "site": "...",     // str (optional)
+                "title": "...",    // str (optional)
+                "url": "...",      // str (optional)
+                "abstract": "...", // str (optional)
                 "index": ...,      // int
-                "type": "web",     // str
+                "type": "web",     // str (optional)
                 "node_count": ...  // int
             },
             "nodes": [
@@ -213,10 +213,12 @@ Terminology:
 
 ## Output
 
-> 
+> Same with output schema of `/retrievals_to_context`
 
 ```js
-
+{
+    "context": ...  // str
+}
 ```
 
 </details>
