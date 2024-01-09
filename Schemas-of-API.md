@@ -2,11 +2,14 @@ Terminology:
 - **question**: Original user input or prompt
 - **query**: Input text for search engine
 
-## `/search_by_query`
+# `/search_by_query`
 
-**Description: Search web by query (keywords).**
+<details open>
+<summary>
+<b>Description: Search web by query (keywords).</b>
+</summary>
 
-Input Schema:
+Input:
 
 ```js
 {
@@ -17,7 +20,7 @@ Input Schema:
 }
 ```
 
-Output Schema:
+Output:
 
 ```js
 {
@@ -37,9 +40,14 @@ Output Schema:
 }
 ```
 
-## `/question_to_queries`:
+</details>
 
-**Description: Utilize LLM to understand user's question and instructions, then break to search-engine queries.**
+# `/question_to_queries`:
+
+<details open>
+<summary>
+<b>Description: Utilize LLM to understand user's question and instructions, then break to search-engine queries.</b>
+</summary>
 
 Input Schema:
 
@@ -64,11 +72,16 @@ Output Schema:
 }
 ```
 
-## `/retrieve_from_search_results`:
+</details>
 
-**Description: Retrieve and extract related texts of query with embedding similarity ranking.**
+# `/retrieve_from_search_results`
 
-Input Schema: (Similar to output schema of `/search`)
+<details open>
+<summary>
+<b>Description: Retrieve and extract related texts of query with embedding similarity ranking.</b>
+</summary>
+
+Input: (Similar to output schema of `/search`)
 
 ```js
 {
@@ -90,7 +103,7 @@ Input Schema: (Similar to output schema of `/search`)
 }
 ```
 
-Output Schema:
+Output:
 
 ```js
 {
@@ -120,11 +133,16 @@ Output Schema:
 }
 ```
 
-## `/question_to_references`:
+</details>
 
-**Description: Search web references for question, and return prompt. (Combination of `/question_to_queries`, `/search`, `/retrieve`).**
+# `/question_to_references`
 
-Input Schema: (Same with input schema of `/question_to_queries`)
+<details open>
+<summary>
+<b>Description: Search web references for question, and return prompt. (Combination of `/question_to_queries`, `/search`, `/retrieve`).</b>
+</summary>
+
+Input: (Same with input schema of `/question_to_queries`)
 
 ```js
 {
@@ -137,3 +155,5 @@ Output Schema:
 ```js
 
 ```
+
+</details>
