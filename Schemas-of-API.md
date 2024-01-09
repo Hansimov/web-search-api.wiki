@@ -9,7 +9,7 @@ Terminology:
 <b>Description: Search web by query (keywords).</b>
 </summary>
 
-Input:
+## Input
 
 ```js
 {
@@ -20,7 +20,7 @@ Input:
 }
 ```
 
-Output:
+## Output
 
 ```js
 {
@@ -42,14 +42,15 @@ Output:
 
 </details>
 
-# `/question_to_queries`:
+
+# `/question_to_queries`
 
 <details open>
 <summary>
 <b>Description: Utilize LLM to understand user's question and instructions, then break to search-engine queries.</b>
 </summary>
 
-Input Schema:
+## Input
 
 ```js
 {
@@ -57,8 +58,7 @@ Input Schema:
 }
 ```
 
-Output Schema:
-
+## Output
 
 ```js
 {
@@ -81,7 +81,9 @@ Output Schema:
 <b>Description: Retrieve and extract related texts of query with embedding similarity ranking.</b>
 </summary>
 
-Input: (Similar to output schema of `/search`)
+## Input
+
+> Similar to output schema of `/search_by_query`
 
 ```js
 {
@@ -103,7 +105,7 @@ Input: (Similar to output schema of `/search`)
 }
 ```
 
-Output:
+## Output
 
 ```js
 {
@@ -142,7 +144,8 @@ Output:
 <b>Description: Search web references for question, and return prompt. (Combination of `/question_to_queries`, `/search`, `/retrieve`).</b>
 </summary>
 
-Input: (Same with input schema of `/question_to_queries`)
+## Input
+> Same with input schema of `/question_to_queries`
 
 ```js
 {
@@ -150,7 +153,7 @@ Input: (Same with input schema of `/question_to_queries`)
 }
 ```
 
-Output Schema:
+## Output
 
 ```js
 
