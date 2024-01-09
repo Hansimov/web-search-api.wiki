@@ -37,7 +37,7 @@ Terminology:
 
 </details>
 
-# `/search_by_query`
+# `/queries_to_search_results`
 
 <details open>
 <summary>
@@ -48,9 +48,9 @@ Terminology:
 
 ```js
 {
-    "query": "...",   // str
+    "queries": ["...", ...], // list[str]
     "results_num": 5, // int
-    "safe": false,    // bool
+    "safe": false,  // bool
     "types":["web", "image", "video", "news"], // list[str]
 }
 ```
@@ -58,26 +58,29 @@ Terminology:
 ## Output
 
 ```js
-{
-    "query": "...", // str
-    "results": [
-        {
-            "site": "...",     // str
-            "title": "...",    // str
-            "url": "...",      // str
-            "abstract": "...", // str
-            "text": "...",     // str
-            "index": 0,        // int
-            "type": "web"      // str
-        },
-        ...
-    ]
-}
+[
+    {
+        "query": "...", // str
+        "search_results": [
+            {
+                "site": "...",     // str
+                "title": "...",    // str
+                "url": "...",      // str
+                "abstract": "...", // str
+                "text": "...",     // str
+                "index": 0,        // int
+                "type": "web"      // str
+            },
+            ...
+        ]
+    },
+    ...
+]
 ```
 
 </details>
 
-# `/retrieve_from_search_results`
+# `/search_results_to_retrievals`
 
 <details open>
 <summary>
@@ -91,7 +94,7 @@ Terminology:
 ```js
 {
     "query": "...", // str
-    "results": [
+    "search_results": [
         {
             "site": "...",     // str
             "title": "...",    // str
