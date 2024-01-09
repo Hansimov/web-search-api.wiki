@@ -3,7 +3,7 @@ Terminology:
 - **query**: Input text for search engine
 
 
-# `/question_to_queries`
+# `/question_to_queries` <sup>(Require LLM)</sup>
 
 <details open>
 <summary>
@@ -37,7 +37,7 @@ Terminology:
 
 </details>
 
-# `/queries_to_search_results`
+# `/queries_to_search_results` <sup>(Require Web Connectivity)</sup>
 
 <details open>
 <summary>
@@ -80,7 +80,7 @@ Terminology:
 
 </details>
 
-# `/search_results_to_retrievals`
+# `/search_results_to_retrievals` <sup>(Require Embedding)</sup>
 
 <details open>
 <summary>
@@ -192,7 +192,7 @@ Terminology:
 ```
 
 
-# `/question_to_context`
+# `/question_to_context` <sup>(Require LLM, Web Connectivity and Embedding)</sup>
 
 <details open>
 <summary>
