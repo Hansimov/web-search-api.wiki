@@ -1,7 +1,6 @@
-Terminology:
+Terminology
 - **question**: Original user input or prompt
 - **query**: Input text for search engine
-
 
 # `/question_to_queries` <sup>(Require LLM)</sup>
 
