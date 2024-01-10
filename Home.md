@@ -60,7 +60,7 @@ Terminology
 [
     {
         "query": "...", // str
-        "search_results": [
+        "query_results": [
             {
                 "site": "...",     // str
                 "title": "...",    // str
@@ -96,7 +96,7 @@ Terminology
 ```js
 {
     "query": "...", // str
-    "search_results": [
+    "query_results": [
         {
             "site": "...",     // str (optional)
             "title": "...",    // str (optional)
