@@ -71,6 +71,9 @@ Terminology
                 "type": "web"      // str
             },
             ...
+        ],
+        "related_questions": [
+            "...",  // str
         ]
     },
     ...
@@ -104,6 +107,9 @@ Terminology
             "type": "web"      // str (optional)
         },
         ...
+    ],
+    "related_questions": [
+        "...",  // str
     ],
     "token_limit": 8192, // int (optional), limit of total token count of returned retrievals
     "top_k": 20          // int (optional), limit of count of retrieval nodes or text chunks
