@@ -66,7 +66,7 @@ Terminology
                 "title": "...",    // str
                 "url": "...",      // str
                 "abstract": "...", // str
-                "text": "...",     // str
+                "text": "...",     // str, extracted text of webpage
                 "index": 0,        // int
                 "type": "web"      // str
             },
